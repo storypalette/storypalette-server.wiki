@@ -42,7 +42,7 @@ This guide is tested on a Mac Mini with OS X El Capitan (10.11.3) but may work o
 
 - Download the latest version from [here](https://github.com/storypalette/storypalette-player-app/releases)
 - Unzip and copy `Storypalette Player.app` to `\Applications`
-- Use a text editor, such as [Atom](https://atom.io) to create a new text file `config.js` with the following content:  
+- Use a text editor such as [Atom](https://atom.io) (*not* TextEdit!) to create a new text file `config.js` with the following content:  
 
 ```js
 module.exports = {
