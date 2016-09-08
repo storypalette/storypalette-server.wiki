@@ -9,7 +9,32 @@ This guide is tested on a Mac Mini with OS X El Capitan (10.11.3) but may work o
 
 ## Software
 
-- Install storypalette-player-app
+## Install Storypalette Player 
+
+- Download the latest version from [here](https://github.com/storypalette/storypalette-player-app/releases)
+- Unzip and copy `Storypalette Player.app` to `\Applications`
+- Use a text editor, such as [Atom](https://atom.io) to create a new text file `config.js` with the following content:  
+
+```js
+module.exports = {
+  // Player user's username and password
+  credentials: {
+    username: '<player username goes here>',
+    password: '<player password goes here>'
+  },
+
+  // URL to the Player interface
+  playerUrl: 'http://player.storypalette.net',
+
+  // If true: start in fullscreen and hide mouse cursor
+  kioskMode: true,
+
+  // Wait this many ms before creating windows.
+  // Useful in a kiosk environment with other applications running.
+  windowDelay: 5000,
+};
+```
+- Download Install storypalette-player-app
   - Follow instructions here: https://github.com/storypalette/storypalette-player-app
 
 - Setup TeamViewer: Remote support and maintenance
