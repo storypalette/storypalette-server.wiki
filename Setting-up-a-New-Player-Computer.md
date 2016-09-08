@@ -23,28 +23,28 @@ Add computer to web interface https://login.teamviewer.com
 ## Computer Settings
 - System Preferences → Sharing
   - Enter computer name, for example “sp-msb-grottan"
-System Preferences → Dock
-Check Automatically hide and show the Dock
-System Preferences → Notifications
-Turn on Do Not Disturb 03:00 - 02:59
-System Preferences → AppStore
-Disable Automatically check for updates
-System Preferences → Users and Groups
-Login Options → Automatic Login On
-System Preferences → Security and Privacy
-General → Disable Require password
-System Preferences → Desktop and Screen Saver
-Start after → Never
-System Preferences → Energy Saver
-Turn off display → Never
-Disable Put hard disk to sleep
-Enable Startup automatically after a power failure
-Disable Power Nap
-Schedule
-Start/wake up Every day, 7.00
-Turn Off Every day, 23.00
-System Preferences → Sound
-Minimize Alert Volume
-Uncheck Play user interface sound
-System Preferences → Bluetooth → Advanced
-Uncheck all “Open Bluethooth Setup Assistant…” boxes
+- System Preferences → Dock
+  - Check Automatically hide and show the Dock
+- System Preferences → Notifications
+  - Turn on Do Not Disturb 03:00 - 02:59
+- System Preferences → AppStore
+  - Disable Automatically check for updates
+- System Preferences → Users and Groups
+  - Login Options → Automatic Login On
+- System Preferences → Security and Privacy
+  - General → Disable Require password
+- System Preferences → Desktop and Screen Saver
+  - Start after → Never
+- System Preferences → Energy Saver
+  - Turn off display → Never
+  - Disable Put hard disk to sleep
+  - Enable Startup automatically after a power failure
+  - Disable Power Nap
+  - Schedule
+    - Start/wake up Every day, 7.00
+    - Turn Off Every day, 23.00
+- System Preferences → Sound
+  - Minimize Alert Volume
+  - Uncheck Play user interface sound
+- System Preferences → Bluetooth → Advanced
+- Uncheck all “Open Bluethooth Setup Assistant…” boxes
