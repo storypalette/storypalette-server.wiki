@@ -48,8 +48,8 @@ This guide is tested on a Mac Mini with OS X El Capitan (10.11.3) but may work o
 module.exports = {
   // Player user's username and password
   credentials: {
-    username: '<player username goes here>',
-    password: '<player password goes here>'
+    username: 'your player username goes here',
+    password: 'your player password goes here'
   },
 
   // URL to the Player interface
