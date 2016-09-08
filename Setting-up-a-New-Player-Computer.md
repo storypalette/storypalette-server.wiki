@@ -9,7 +9,7 @@ This guide is tested on a Mac Mini with OS X El Capitan (10.11.3) but may work o
 
 ## Software
 
-## Install Storypalette Player 
+### Install Storypalette Player 
 
 - Download the latest version from [here](https://github.com/storypalette/storypalette-player-app/releases)
 - Unzip and copy `Storypalette Player.app` to `\Applications`
@@ -34,6 +34,10 @@ module.exports = {
   windowDelay: 5000,
 };
 ```
+- Move `config.js` to `~/Library/Application Support/Storypalette Player/config.js`
+  - Tip: `~` is your user folder so the path for me is `/Users/erik/Library/Application Support/Storypalette Player/`
+  - Tip: Follow [these instructions](http://osxdaily.com/2013/10/28/show-user-library-folder-os-x-mavericks/) if you can't see your `Library` folder
+
 - Download Install storypalette-player-app
   - Follow instructions here: https://github.com/storypalette/storypalette-player-app
 
