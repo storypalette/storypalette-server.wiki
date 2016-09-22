@@ -2,6 +2,7 @@ This guide is tested on a Mac Mini with OS X El Capitan (10.11.3) but may work o
 
 ## Hardware
 
+- If the computer has been used previously, you may need to [reinstall OS X](https://support.apple.com/en-us/HT204904)
 - Pair Bluetooth keyboard and mouse
 - Connect DMX Interface 
 - Connect projector HDMI cable
